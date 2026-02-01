@@ -1,0 +1,5 @@
+requests
+Pillow
+flask
+gunicorn
+google-cloud-storage
